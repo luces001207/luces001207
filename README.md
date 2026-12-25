@@ -1,30 +1,17 @@
-# 👋 Hi, I'm **En "Lucas" Mong**
+# En “Lucas” Mong
 
-🎓 **M.S. Cybersecurity — Northeastern University (4.0 GPA)**  
-🎖️ **ISC2 Certified in Cybersecurity (CC)**  
-🏅 **CompTIA Security+ Certified**              
-🔍 **Threat Detection | Incident Response | Digital Forensics | Cloud Security**  
-🛡️ **Aspiring SOC Analyst Intern | Blue Team Practitioner | Security Researcher**  
-💼 Former Intern — **Boston Homeland Security Investigations (Global Trade Division)**       
-🕵️ **Cybersecurity Profolio-** https://luces001207.github.io/enmongportfolio/
+**Associate Cybersecurity Engineer at American Family Insurance** · Boston, MA
 
----
+[**View my portfolio**](https://luces001207.github.io/enmongportfolio/) · [Selected work](https://luces001207.github.io/enmongportfolio/#projects) · [Writing](https://luces001207.github.io/enmongportfolio/#blog) · [View or print my résumé](https://luces001207.github.io/enmongportfolio/#resume)
 
-## 📄 My Resume
+## About me
 
-👉 **[Download My Cybersecurity Resume (PDF)](https://github.com/luces001207/luces001207/blob/main/EN%20MONG%20CSDP%20Resume.pdf)**  
+I came to cybersecurity through criminology and sociology at UMass Boston. During my internship at Homeland Security Investigations, I worked with digital evidence. I wanted to understand the systems behind that evidence, so I went on to earn my MS in Cybersecurity at Northeastern University in December 2026.
 
-## 🚀 About Me
+Before joining American Family Insurance full time, I interned in endpoint engineering and enterprise vulnerability management. Two projects from Northeastern shaped how I think about security today.
 
-I'm a cybersecurity graduate student passionate about **defense, investigation, threat detection, and secure system engineering**.
-
-With a dual bachelor’s degree in **Criminology & Criminal Justice** and **Sociology** (*summa cum laude*), I combine:
-
-- 🕵️ Investigative & analytical thinking  
-- 🛡️ Modern cybersecurity engineering  
-- 💡 Hands-on blue team experience  
-
-My work covers **network security**, **malware analysis**, **SIEM detection engineering**, and **cryptographic systems**, with a growing interest in **blockchain security** and **decentralized threat intelligence**.
+- **Medical device security.** My team studied the Mira Ultra 4 fertility tracker and its companion app. We presented our findings at DEF CON 34’s Biohacking Village. The [CISA advisory](https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-223-01) covers eight CVEs.
+- **Detection engineering.** I co-built [AT2C](https://luces001207.github.io/enmongportfolio/#projects), a capstone project that turns threat advisories into tested Suricata rules. An engineer reviews the evidence and decides whether to approve each rule.
 
 ---
 
@@ -136,9 +123,9 @@ A simple keylogger built for educational and ethical cybersecurity testing purpo
 ---
 
 ## 🏅 Certifications
-- **AWS Cloud Petitioner** — *August 2026*
+- **AWS Certified Cloud Practitioner** — *August 2026*
 - **CompTIA Security+** — *Jan 2026*
-- **ISC2 Certified in Cybersecurity (CC)** — *June 2025*  
+- **ISC2 Certified in Cybersecurity (CC)** — *August 2025*  
 - **Google Foundations of Cybersecurity** — *Jan 2025*
 
 ---
