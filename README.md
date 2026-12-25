@@ -4,6 +4,8 @@
 
 [**View my portfolio**](https://luces001207.github.io/enmongportfolio/) · [Selected work](https://luces001207.github.io/enmongportfolio/#projects) · [Writing](https://luces001207.github.io/enmongportfolio/#blog) · [View or print my résumé](https://luces001207.github.io/enmongportfolio/#resume)
 
+[![En Mong’s cybersecurity portfolio. Open the live site.](./portfolio-preview.jpg)](https://luces001207.github.io/enmongportfolio/)
+
 ## About me
 
 I came to cybersecurity through criminology and sociology at UMass Boston. During my internship at Homeland Security Investigations, I worked with digital evidence. I wanted to understand the systems behind that evidence, so I went on to earn my MS in Cybersecurity at Northeastern University in December 2026.
